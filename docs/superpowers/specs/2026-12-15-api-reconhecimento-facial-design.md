@@ -1,6 +1,6 @@
 # Design: API de reconhecimento de pessoas autorizadas (fase 1)
 
-Status: aguardando aprovação.
+Status: aprovado em 2026-12-15.
 Itens marcados com **(proposta)** foram decididos pelo Claude e podem ser mudados.
 
 ## Intenção
