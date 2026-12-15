@@ -166,7 +166,7 @@ test('persists across reopen')                        // arquivo temporário
 
 **Interfaces:**
 - Consumes: `FaceEngine`, `UnsupportedMediaError`, `PeopleStore`.
-- Produces: `buildApp(deps: { store: PeopleStore; engine: FaceEngine; apiKey: string; threshold: number }): FastifyInstance`; `createFakeEngine(facesByContent: Record<string, DetectedFace[]>): FaceEngine` (chave = texto do arquivo; chave desconhecida lança `UnsupportedMediaError`).
+- Produces: `buildApp(deps: { store: PeopleStore; engine: FaceEngine; apiKey: string; threshold: number }): FastifyInstance`; `createFakeEngine(facesByContent: Record<string, DetectedFace[]>): FaceEngine` (chave = texto do arquivo; a chave `*`, se existir, vale para qualquer outro conteúdo, como quadros de vídeo; sem ela, chave desconhecida lança `UnsupportedMediaError`).
 
 Rotas: `POST /people` `{ name, consent: true }` → 201 `Person`; `GET /people` → 200 `Person[]`; `DELETE /people/:id` → 204; `POST /people/:id/photos` multipart campo `file` → 201 `{ personId, photoCount }`.
 
