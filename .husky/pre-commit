@@ -1,0 +1,4 @@
+if [ "$(git symbolic-ref --short HEAD 2>/dev/null)" = "main" ]; then
+  echo "Commit direto na main não é permitido. Crie uma branch: git switch -c feat/minha-tarefa"
+  exit 1
+fi
